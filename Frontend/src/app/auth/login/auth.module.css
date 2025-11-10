@@ -1,0 +1,32 @@
+.loginContainer {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    width: 400px;
+}
+
+.inputText {
+    padding: 7px 10px;
+    border-radius: 30;
+    outline: none;
+    border: none
+}
+
+.normalBtn {
+    display: block;
+    align-self: center;
+    padding: 5px 7px;
+    width: 80px;
+    border-radius: 5;
+    border: none;
+    outline: none;
+}
+
+.loginBtn {
+    background: red;
+}
+
+.normalBtn:hover {
+    background: orange;
+    color: blue;
+}

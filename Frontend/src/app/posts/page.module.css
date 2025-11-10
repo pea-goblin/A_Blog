@@ -1,0 +1,100 @@
+.posts {
+    padding-top: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: .5rem;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 0.5rem;
+}
+
+.postContainer {
+    gap: .5rem;
+    width: 100%;
+    ;
+}
+
+.post {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    border-bottom: 1px solid silver;
+    gap: 1rem;
+    padding: 0.5rem;
+}
+
+.postTitle {
+    text-decoration: underline;
+    color: blue;
+    font-weight: 600;
+    font-size: 18;
+}
+
+.avatarSection {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    ;
+}
+
+.postInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    ;
+    max-width: 800px;
+}
+
+
+
+.activeBtn {
+    color: rgb(1, 41, 101);
+}
+
+.currBtn {
+    color: rgb(1, 41, 101);
+
+}
+
+
+.pagnigationContainer {
+    display: flex;
+    /* flex-direction: column; */
+    /* margin-right: 1rem; */
+    gap: .5em;
+}
+
+.pagnigationItem {
+    font-size: 16;
+    font-weight: 600;
+    padding: 7px 5px;
+}
+
+
+.searchInput {
+    padding: 7px 14px 7px 20px;
+    border-radius: 30;
+    outline: none;
+    border: none;
+    background: rgb(172, 170, 170);
+    font-size: 16;
+    width: 500px;
+}
+
+.selectInput {
+    padding: 5px 7px;
+    border: none;
+    outline: none;
+    font-weight: 600;
+}
+
+.imageCover {
+    width: 150;
+    height: 150;
+    display: block;
+}

@@ -1,0 +1,23 @@
+services:
+  db:
+    image: postgres
+    container_name: pgdb
+    restart: always
+    environment:
+      - POSTGRES_USER=admin1
+      - POSTGRES_PASSWORD=123456
+      - POSTGRES_DB=test
+      - PGUSER=admin1
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - 5432:5432
+
+  adminer:
+    image: adminer
+    restart: always
+    ports:
+      - 8080:8080
+      
+volumes:
+  pgdata:
