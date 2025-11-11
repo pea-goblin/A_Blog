@@ -9,20 +9,20 @@ const AboutUs = () => {
             <h1><i>Về tác giả </i></h1>
             <div className={`${styles.container}`}>
                 <div className={`${styles.avatar}`}>
-                    <img src="/avatar.jpg"
+                    <img src="#"
                         style={{ borderRadius: '50%' }}
                         width={100}
                         height={100}
                     />
-                    Woo Hu
+                    LLL
                 </div>
                 <div className={`${styles.introduction}`}>
-                    <span>Mình tên thật là Hữu một coder lỏ và đang trên hành trình tạo ra sản phẩm ấn tượng #$%^&.</span>
+                    <span>Mình tên thật là F một coder lỏ và đang trên hành trình phát triển #$%^&.</span>
                     <div className={`${styles.follow}}`}>
                         <span >
                             Theo dõi mình thêm :
                         </span>
-                        <a href={'https://github.com/'}
+                        <a href={'https://github.com/pea-goblin'}
                             target="_blank"
                             rel="noopener noreferrer"
                         >
@@ -35,7 +35,7 @@ const AboutUs = () => {
                             />
                         </a>
 
-                        <a href={'https://github.com/'}
+                        <a href={'https://github.com/pea-goblin'}
                             target="_blank"
                             rel="noopener noreferrer"
                         >
