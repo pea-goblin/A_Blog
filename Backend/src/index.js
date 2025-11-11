@@ -2,11 +2,10 @@ import express from 'express';
 import cors from 'cors';
 import cookieParser from 'cookie-parser';
 import configRoutes from './routes';
-import dotenv from 'dotenv';
-import errorHandler from './middlewares/error.middleware';
+import middlewares from './middlewares';
+import logger from './utils/logger';
 
 const app = express();
-dotenv.config();
 
 app.use(cors({
     origin: 'http://localhost:3000',
@@ -19,10 +18,8 @@ app.use(cookieParser());
 
 configRoutes(app);
 
-app.use('*', (req, res) => {
-    res.status(404).json({ error: 'Path does not found!' });
-});
+app.use('/', middlewares.unknown);
 
-app.use(errorHandler);
+app.use(middlewares.errorHandler);
 
 export default app;

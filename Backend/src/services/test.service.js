@@ -1,4 +1,4 @@
-import db from './../../config/db';
+import db from './../../config/db.config';
 
 const QUERY_GET_ALL_CARS = 'SELECT * FROM cars;';
 

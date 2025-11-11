@@ -1,4 +1,4 @@
-import db from "../../config/db";
+import db from "../../config/db.config";
 
 export const find = async (options) => {
     const {

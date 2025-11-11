@@ -1,12 +1,22 @@
 import { v2 as cloudinary } from 'cloudinary';
-import config from './';
+import env from './env.config';
+import logger from '../src/utils/logger';
 
 cloudinary.config({
-    cloud_name: config.CLOUDINARY_CLOUD_NAME,
-    api_key: config.CLOUDINARY_API_KEY,
-    api_secret: config.CLOUDINARY_API_SECRET,
+    cloud_name: env.CLOUDINARY_CLOUD_NAME,
+    api_key: env.CLOUDINARY_API_KEY,
+    api_secret: env.CLOUDINARY_API_SECRET,
     secure: true,
 });
-console.log(cloudinary.config());
+
+cloudinary.config();
+
+cloudinary.api.ping()
+    .then(r => {
+        logger.info(">>>connected to coundinary");
+    })
+    .catch(e => {
+        logger.error("failed to connect coundinary:", e);
+    })
 
 export default cloudinary;

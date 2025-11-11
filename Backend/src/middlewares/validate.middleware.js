@@ -1,6 +1,6 @@
 import { ZodError } from "zod";
 
-const validate = (schema) => async (req, res, next) => {
+export const validate = (schema) => async (req, res, next) => {
     try {
         await schema.parseAsync({
             body: req.body,
@@ -20,5 +20,3 @@ const validate = (schema) => async (req, res, next) => {
         return next(error);
     }
 };
-
-export default validate;

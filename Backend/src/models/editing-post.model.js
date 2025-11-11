@@ -1,5 +1,5 @@
 
-import db from '../../config/db.js';
+import db from '../../config/db.config.js';
 import { findByEmail } from './user.model.js';
 
 export const findByUserEmail = async (email) => {

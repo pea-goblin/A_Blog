@@ -4,8 +4,9 @@
   "description": "backend for the  blog website",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon --exec npx babel-node app",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "cross-env NODE_ENV=PRD node app.js",
+    "dev": "cross-env NODE_ENV=DEV nodemon --exec npx babel-node app",
+    "test": "cross-env NODE_ENV=TEST node test"
   },
   "author": "",
   "license": "ISC",
@@ -19,7 +20,8 @@
     "cookie": "^1.0.2",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
-    "dotenv": "^17.2.1",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.2.3",
     "express": "4.21.2",
     "express-async-handler": "^1.2.0",
     "jsonwebtoken": "^9.0.2",

@@ -1,5 +1,5 @@
 
-import db from "../../config/db";
+import db from "../../config/db.config";
 
 export const saveUrl = async (url) => {
     const QUERY_INSERT_URL_IMAGES = `INSERT INTO url_images (url) values ($1);`;
